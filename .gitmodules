@@ -1,0 +1,28 @@
+[submodule "_inc/modules/zzwrap"]
+	path = _inc/modules/zzwrap
+	url = git@github.com:koenige/zzwrap
+	branch = main
+[submodule "_inc/modules/zzbrick"]
+	path = _inc/modules/zzbrick
+	url = git@github.com:koenige/zzbrick
+	branch = main
+[submodule "_inc/library/markdown-extra"]
+	path = _inc/library/markdown-extra
+	url = git@github.com:michelf/php-markdown
+	branch = lib
+[submodule "www/_behaviour/vxjs"]
+	path = www/_behaviour/vxjs
+	url = git@github.com:Vectrex/vxJS
+	branch = master
+[submodule "_inc/modules/zzform"]
+	path = _inc/modules/zzform
+	url = git@github.com:koenige/zzform
+	branch = main
+[submodule "_inc/modules/default"]
+	path = _inc/modules/default
+	url = git@github.com:koenige/modules-default
+	branch = main
+[submodule "_inc/modules/media"]
+	path = _inc/modules/media
+	url = git@github.com:koenige/modules-media
+	branch = main
